@@ -4,4 +4,6 @@
 
 [运算符](http://www.runoob.com/linux/linux-shell-basic-operators.html)
 
+[linux网络带宽消耗](https://blog.csdn.net/huangjin0507/article/details/51878488)
+
 
